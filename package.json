@@ -1,0 +1,15 @@
+{
+  "name": "jmode-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Strict JSON checker for model output lines.",
+  "bin": { "jmode": "./src/cli.ts" },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  },
+  "author": "Kaito Goh",
+  "license": "MIT",
+  "engines": { "node": ">=22.6" }
+}
